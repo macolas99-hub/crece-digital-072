@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WBarahona Digital | Productos que Transforman</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    nav {
+      background: #444;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+    .btn-whatsapp {
+      background: #25d366;
+      color: white;
+      padding: 15px 25px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn-whatsapp:hover {
+      background: #1ebe5d;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .product {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .product h3 {
+      margin-top: 0;
+    }
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>WBarahona Digital</h1>
+    <p>Productos digitales que te impulsan</p>
+  </header>
+
+  <nav>
+    <a href="#productos">Productos</a>
+    <a href="#regalo">Regalo</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section class="hero">
+    <h2>¡Transforma tu aprendizaje!</h2>
+    <p>Descubre nuestros cursos, ebooks y herramientas digitales. ¡Recibe un regalo exclusivo por WhatsApp!</p>
+    <a class="btn-whatsapp" href="https://wa.me/50235928444?text=Hola%2C%20quiero%20mi%20regalo%20digital">¡Quiero mi regalo!</a>
+  </section>
+
+  <section class="section" id="productos">
+    <h2>📦 Nuestros Productos</h2>
+    <div class="product">
+      <h3>🎸 Curso de Bajo Eléctrico</h3>
+      <p>Aprende desde cero con clases prácticas, ejercicios y guía PDF. Ideal para principiantes.</p>
+    </div>
+    <div class="product">
+      <h3>📘 Ebook: Productividad Creativa</h3>
+      <p>Domina tu tiempo y energía con estrategias para emprendedores digitales.</p>
+    </div>
+    <div class="product">
+      <h3>🧰 Plantillas para Redes Sociales</h3>
+      <p>Diseños editables para Instagram, Facebook y TikTok. Listos para usar.</p>
+    </div>
+  </section>
+
+  <section class="section" id="regalo">
+    <h2>🎁 Regalo Exclusivo</h2>
+    <p>Recibe una clase gratuita + guía PDF directamente en tu WhatsApp. Solo haz clic en el botón:</p>
+    <a class="btn-whatsapp" href="https://wa.me/50235928444?text=Hola%2C%20quiero%20mi%20regalo%20digital">Solicitar regalo</a>
+  </section>
+
+  <section class="section" id="contacto">
+    <h2>📞 Contacto</h2>
+    <p>¿Tienes dudas o quieres colaborar? Escríbenos directamente por WhatsApp.</p>
+    <a class="btn-whatsapp" href="https://wa.me/50235928444?text=Hola%2C%20quiero%20más%20información%20sobre%20sus%20productos">Enviar mensaje</a>
+  </section>
+
+  <footer>
+    © 2025 WBarahona Digital | Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
